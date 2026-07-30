@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mentions légales - Mindset Money</title>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.container {
+    background:white;
+    padding:25px;
+    border-radius:15px;
+}
+
+h1, h2 {
+    color:#b8860b;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+<h1>Mentions légales</h1>
+
+<h2>Présentation du site</h2>
+
+<p>
+Mindset Money est un site dédié au partage de contenus sur le business, le développement personnel, la technologie et les opportunités numériques.
+</p>
+
+<h2>Responsable du site</h2>
+
+<p>
+Le responsable du site est l'équipe Mindset Money.
+</p>
+
+<h2>Propriété intellectuelle</h2>
+
+<p>
+Les contenus présents sur ce site sont protégés. Toute reproduction non autorisée peut être interdite.
+</p>
+
+<h2>Contact</h2>
+
+<p>
+Pour toute question, veuillez utiliser la page Contact du site.
+</p>
+
+</div>
+
+</body>
+
+</html>

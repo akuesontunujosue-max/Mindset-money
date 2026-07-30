@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Politique de confidentialité - Mindset Money</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.container {
+    background:white;
+    padding:25px;
+    border-radius:15px;
+}
+
+h1, h2 {
+    color:#b8860b;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Politique de confidentialité</h1>
+
+<p>
+Bienvenue sur Mindset Money. Nous respectons la confidentialité de nos visiteurs.
+</p>
+
+<h2>Collecte des informations</h2>
+
+<p>
+Nous pouvons collecter certaines informations lorsque vous utilisez notre site, par exemple lors d'un contact ou d'une inscription.
+</p>
+
+<h2>Utilisation des données</h2>
+
+<p>
+Les informations collectées servent uniquement à améliorer l'expérience des utilisateurs.
+</p>
+
+<h2>Cookies</h2>
+
+<p>
+Notre site peut utiliser des cookies pour améliorer la navigation et afficher des contenus adaptés.
+</p>
+
+<h2>Contact</h2>
+
+<p>
+Pour toute question concernant cette politique, contactez-nous via notre page Contact.
+</p>
+
+</div>
+
+</body>
+</html>

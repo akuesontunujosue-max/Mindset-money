@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="icon" type="image/png" href="logo.png"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mindset Money : conseils sur le business, l'entrepreneuriat, le mindset, la technologie et les opportunités en ligne.">
+
+<meta name="keywords" content="business, argent en ligne, entrepreneuriat, mindset, motivation, intelligence artificielle, technologie">
+
+<meta name="author" content="Mindset Money">
+<title>Mindset Money - Business, Motivation et Technologie</title>
+.search {
+    text-align: center;
+    padding: 20px;
+    background: white;
+}
+
+.search input {
+    width: 70%;
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.search button {
+    padding: 12px 18px;
+    border-radius: 20px;
+    border: none;
+    background: gold;
+    cursor: pointer;
+}
+<.search {
+    text-align: center;
+    padding: 20px;
+    background: white;
+}
+
+.search input {
+    width: 70%;
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.search button {
+    padding: 12px 18px;
+    border-radius: 20px;
+    border: none;
+    background: gold;
+    cursor: pointer;style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #111;
+    color: gold;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+header p {
+    color: white;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: gold;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: #b8860b;
+}
+
+.card {
+    background: white;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}.partage {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.partage a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 15px;
+    background: gold;
+    color: black;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.pub {
+    margin: 20px;
+    padding: 25px;
+    background: #eee;
+    border-radius: 15px;
+    text-align: center;
+    color: #555;
+    font-weight: bold;
+}</style>.hero {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(#111, #333);
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: white;
+}
+
+.hero p {
+    color: white;
+    font-size: 18px;
+    max-width: 500px;
+}nav {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+</head>
+<script>
+function rechercher() {
+
+let recherche = document.querySelector(".search input").value.toLowerCase();
+
+let cartes = document.querySelectorAll(".card");
+
+cartes.forEach(function(card) {
+
+let texte = card.innerText.toLowerCase();
+
+if (texte.includes(recherche)) {
+    card.style.display = "block";
+} else {
+    card.style.display = "none";
+}
+
+});
+
+}
+</script>
+<footer>
+
+<p>© 2026 Mindset Money</p>
+
+<a href="confidentialite.html">
+Politique de confidentialité
+</a>
+
+</footer><body>
+<nav>
+<div class="search">
+    <input type="text" placeholder="Rechercher un article...">
+    <button onclick="rechercher()">🔎</button>
+</div>
+    <a href="index.html">Accueil</a>
+    <a href="business.html">Business</a>
+    <a href="mindset.html">Mindset</a>
+    <a href="technologie.html">Technologie</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<header class="hero">
+
+<div class="logo">
+💰 MINDSET MONEY
+</div>
+
+<h1>
+Développe ton mental. Crée ta richesse.
+</h1>
+
+<p>
+Des conseils sur le business, la technologie et le développement personnel.
+</p>
+
+<a class="btn" href="business.html">
+Commencer maintenant
+</a>
+
+</header>
+<div class="pub">
+
+<p>📢 Espace publicitaire</p>
+
+</div><div class="pub">
+
+<p>📢 Espace publicitaire</p>
+
+</div>
+</header>
+
+
+<section>
+
+<h2>Nos catégories</h2>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1556761175-b413da4baf72" alt="Business">
+
+<h3>💰 5 façons de développer un revenu en ligne</h3>
+
+<p>
+Découvre les méthodes utilisées par les entrepreneurs digitaux.
+</p>
+
+<a class="btn" href="article.html">
+Lire l'article<div class="partage">
+
+<p>Partager :</p>
+
+<a href="https://wa.me/?text=Découvre%20Mindset%20Money" target="_blank">
+WhatsApp
+</a>
+
+<a href="#" >
+Facebook
+</a>
+
+</div>
+</a>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643" alt="Mindset">
+
+<h3>🧠 Le pouvoir du mindset</h3>
+
+<p>
+Pourquoi la discipline et la vision sont importantes pour réussir.
+</p>
+
+<a class="btn" href="mindset.html">
+Lire l'article
+</a>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Technologie">
+
+<h3>📱 Les outils du futur</h3>
+
+<p>
+Découvre les outils numériques et l'intelligence artificielle.
+</p>
+
+<a class="btn" href="technologie.html">
+Lire l'article
+</a>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2>Articles populaires</h2>
+<section>
+<section>
+
+<h2>Pourquoi choisir Mindset Money ?</h2>
+
+<div class="card">
+<h3>📚 Des conseils pratiques</h3>
+<p>
+Apprends le business, le marketing digital, la technologie et le développement personnel grâce à des articles simples et utiles.
+</p>
+</div>
+
+<div class="card">
+<h3>💰 Des opportunités de revenus</h3>
+<p>
+Découvre des idées de business, des moyens de gagner de l'argent en ligne et des outils pour créer ton propre projet.
+</p>
+</div>
+
+<div class="card">
+<h3>🚀 Développe ton potentiel</h3>
+<p>
+Notre objectif est de t'aider à développer les compétences et l'état d'esprit nécessaires pour réussir dans le monde numérique.
+</p>
+</div>
+
+</section>
+<h2>Articles récents</h2><section>
+
+<h2>⭐ Articles populaires</h2>
+<section>
+
+<h2>🔗 Nos recommandations</h2>
+
+<div class="card">
+
+<h3>📚 Formations business</h3>
+
+<p>
+Découvre des ressources pour apprendre le marketing digital, l'entrepreneuriat et les compétences en ligne.
+</p>
+
+<a class="btn" href="#">
+Découvrir
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>🤖 Outils numériques</h3>
+
+<p>
+Découvre des outils utiles pour améliorer ta productivité et créer du contenu.
+</p>
+
+<a class="btn" href="#">
+Découvrir
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>📖 Livres recommandés</h3>
+
+<p>
+Des livres pour développer ton mindset et tes connaissances.
+</p>
+
+<a class="btn" href="#">
+Découvrir
+</a>
+
+</div>
+
+</section>
+<div class="card">
+
+<h3>💰 Comment créer un revenu en ligne avec un téléphone</h3>
+
+<p>
+Découvre les premières étapes pour utiliser les opportunités du digital.
+</p>
+
+<a class="btn" href="article.html">
+Lire l'article
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>🧠 Les 5 habitudes des personnes ambitieuses</h3>
+
+<p>
+Développe une meilleure discipline et améliore ton quotidien.
+</p>
+
+<a class="btn" href="mindset.html">
+Lire l'article
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>📱 Les outils IA qui changent le travail</h3>
+
+<p>
+Découvre comment la technologie peut aider à être plus productif.
+</p>
+
+<a class="btn" href="technologie.html">
+Lire l'article
+</a>
+
+</div>
+
+</section>
+
+<div class="card">
+<h3>💰 5 façons de développer un revenu en ligne</h3>
+
+<p>
+Découvre les méthodes utilisées par les entrepreneurs digitaux.
+</p>
+
+<a class="btn" href="article.html">
+Lire l'article
+</a>
+</div>
+
+<div class="card">
+<h3>🧠 Le pouvoir du mindset</h3>
+<p>
+Pourquoi la discipline et la vision sont importantes pour réussir.
+</p>
+</div>
+
+</section>
+
+
+<section>
+<div class="card" style="text-align:center; background:#eee;">
+<h3>Emplacement Publicité</h3>
+<p>
+Votre publicité peut apparaître ici.
+</p>
+</div>
+</section>
+<footer>
+
+<p>© 2026 Mindset Money</p>
+
+<a href="confidentialite.html">
+Politique de confidentialité
+</a>
+
+<br>
+
+<a href="conditions.html">
+Conditions d'utilisation
+</a>
+
+<br>
+
+<a href="mentions.html">
+Mentions légales
+</a>
+
+</footer>

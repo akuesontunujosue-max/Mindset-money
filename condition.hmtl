@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Conditions d'utilisation - Mindset Money</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.container {
+    background:white;
+    padding:25px;
+    border-radius:15px;
+}
+
+h1, h2 {
+    color:#b8860b;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Conditions d'utilisation</h1>
+
+<p>
+En utilisant le site Mindset Money, vous acceptez les présentes conditions d'utilisation.
+</p>
+
+<h2>Contenu du site</h2>
+
+<p>
+Les articles publiés sur Mindset Money ont pour objectif de partager des informations sur le business, la technologie et le développement personnel.
+</p>
+
+<h2>Responsabilité</h2>
+
+<p>
+Chaque visiteur est responsable de l'utilisation des informations disponibles sur le site.
+</p>
+
+<h2>Modification du site</h2>
+
+<p>
+Mindset Money peut modifier ou améliorer ses contenus à tout moment.
+</p>
+
+</div>
+
+</body>
+</html>
